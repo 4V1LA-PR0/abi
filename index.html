@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Una sorpresa para ti</title>
+<meta name="claude:search" content="Regalo navideño interactivo. Una caja que se sacude, se abre y muestra una carta musical con texto y GIF.">
+<link rel="stylesheet" href="stylegit init.css">
+</head>
+<body>
+<main>
+  <h1 id="title">Tienes un regalo</h1>
+  <button id="box" aria-label="Abrir regalo"><img src="regalo.png" alt="Regalo"></button>
+  <button class="cover" id="cover" hidden>💌 Abre tu carta musical</button>
+  <article class="letter" id="letter" hidden><p id="msg"></p><img id="gif" alt="Toca aquí" role="button" tabindex="0" hidden><img id="foto" alt="Foto de mi amiga" role="button" tabindex="0" hidden></article>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
